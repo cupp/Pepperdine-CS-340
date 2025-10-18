@@ -1,0 +1,8 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/cupp/c/dice/bin/main'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _roll_die, symObjAddr: 0x0, symBinAddr: 0x100003D70, symSize: 0x68 }
+  - { offsetInCU: 0x42, offset: 0x42, size: 0x8, addend: 0x0, symName: _roll_die, symObjAddr: 0x0, symBinAddr: 0x100003D70, symSize: 0x68 }
+  - { offsetInCU: 0x78, offset: 0x78, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x68, symBinAddr: 0x100003DD8, symSize: 0x100 }
+...
